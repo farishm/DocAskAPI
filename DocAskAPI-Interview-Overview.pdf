@@ -1,0 +1,389 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 4 0 R 6 0 R 8 0 R 10 0 R ] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 2757 >>
+stream
+BT
+/F1 10 Tf
+54 738 Td
+14 TL
+(DocAskAPI - Interview Overview) Tj
+T*
+() Tj
+T*
+(1. One-minute explanation) Tj
+T*
+(DocAskAPI is a .NET 10 ASP.NET Core Web API for AI-powered chat, document question) Tj
+T*
+(answering, and agent workflows.) Tj
+T*
+(It integrates Azure OpenAI for chat completions and embeddings, Azure AI Search for vector) Tj
+T*
+(retrieval, and Semantic) Tj
+T*
+(Kernel for agent orchestration and function calling. It also supports conversation memory,) Tj
+T*
+(code-focused prompts,) Tj
+T*
+(and Server-Sent Events \(SSE\) so clients can receive responses incrementally.) Tj
+T*
+() Tj
+T*
+(2. High-level architecture) Tj
+T*
+(Client or React UI -> ASP.NET Core controllers -> application services -> Azure OpenAI and) Tj
+T*
+(Azure AI Search.) Tj
+T*
+(Controllers handle HTTP and streaming. Services contain document ingestion, retrieval,) Tj
+T*
+(conversation, and agent logic.) Tj
+T*
+(Infrastructure includes global exception handling, health checks, CORS, Serilog logging, and) Tj
+T*
+(development OpenAPI docs.) Tj
+T*
+() Tj
+T*
+(3. Core document workflow) Tj
+T*
+(1. The client uploads a PDF using the Documents upload endpoint.) Tj
+T*
+(2. The API validates the file and extracts page text with PdfPig.) Tj
+T*
+(3. Text is split into overlapping chunks so sentences are less likely to be cut in half.) Tj
+T*
+(4. Azure OpenAI generates an embedding for each chunk.) Tj
+T*
+(5. Chunks, embeddings, file names, document IDs, and page numbers are stored in Azure AI) Tj
+T*
+(Search.) Tj
+T*
+(6. A question is embedded and matched against the most relevant chunks using vector search.) Tj
+T*
+(7. Retrieved context is sent to Azure OpenAI, which generates a grounded answer with source) Tj
+T*
+(citations.) Tj
+T*
+() Tj
+T*
+(4. Agent workflow) Tj
+T*
+(The AgentV1 implementation gives Azure OpenAI tools for listing documents, searching) Tj
+T*
+(documents, and calculations.) Tj
+T*
+(The model can select tools, receive their results, and produce a final answer. Tool calls) Tj
+T*
+(and answer tokens can) Tj
+T*
+(be streamed to the client. The agent has maximum step and tool-call limits to prevent) Tj
+T*
+(runaway execution.) Tj
+T*
+(Document content is treated as untrusted data to reduce prompt-injection risk. A) Tj
+T*
+(development-only red-team endpoint) Tj
+T*
+(exercises prompt extraction, forged messages, poisoned PDFs, and tool-spam scenarios.) Tj
+T*
+() Tj
+T*
+(5. Interview talking points) Tj
+T*
+(- RAG means Retrieval-Augmented Generation: retrieve relevant enterprise content before) Tj
+T*
+(generating an answer.) Tj
+T*
+(- Vector search finds semantically similar passages rather than relying only on exact) Tj
+T*
+(keyword matches.) Tj
+T*
+(- SSE is used for one-way streaming from the API to the client and improves perceived) Tj
+T*
+(response time.) Tj
+T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 2554 >>
+stream
+BT
+/F1 10 Tf
+54 738 Td
+14 TL
+(- Semantic Kernel provides an abstraction for prompts, plugins, and agent orchestration.) Tj
+T*
+(- Direct Azure OpenAI tool calling is also demonstrated separately from Semantic Kernel) Tj
+T*
+(plugins.) Tj
+T*
+(- Services are registered through dependency injection and controllers remain relatively) Tj
+T*
+(thin.) Tj
+T*
+() Tj
+T*
+(6. Endpoint catalog - basic chat) Tj
+T*
+(POST /api/Chat) Tj
+T*
+(  Sends one message to Azure OpenAI and returns a complete response.) Tj
+T*
+(POST /api/Stream/chat) Tj
+T*
+(  Sends one message and streams response text using Server-Sent Events.) Tj
+T*
+() Tj
+T*
+(7. Endpoint catalog - conversations) Tj
+T*
+(POST /api/Conversation/Chat) Tj
+T*
+(  Sends a message for a session and preserves previous turns in that session.) Tj
+T*
+(GET /api/Conversation/{sessionId}) Tj
+T*
+(  Returns a summary containing the session ID, turn count, and last user message.) Tj
+T*
+(POST /api/Conversation/stream) Tj
+T*
+(  Streams a response while preserving conversation context for the session.) Tj
+T*
+(DELETE /api/Conversation/{sessionId}) Tj
+T*
+(  Clears the in-memory history for the selected session.) Tj
+T*
+() Tj
+T*
+(8. Endpoint catalog - PDF documents) Tj
+T*
+(POST /api/Documents/Upload) Tj
+T*
+(  Accepts multipart/form-data with a PDF file, extracts text, chunks it, embeds it, and) Tj
+T*
+(indexes it.) Tj
+T*
+(GET /api/Documents/ListDocuments) Tj
+T*
+(  Lists indexed documents or document chunks available in Azure AI Search.) Tj
+T*
+(DELETE /api/Documents/{id}/Delete) Tj
+T*
+(  Deletes a document and its associated vector data.) Tj
+T*
+(POST /api/Documents/{id}/askDocument/stream) Tj
+T*
+(  Searches one document, sends source page events first, then streams a grounded answer.) Tj
+T*
+(POST /api/Documents/AskQuestion/rag) Tj
+T*
+(  Answers a question across all uploaded PDFs and returns the complete answer with sources.) Tj
+T*
+(POST /api/Documents/AskQuestion/ragStream) Tj
+T*
+(  Answers across all uploaded PDFs and streams sources, snippets, scores, and answer tokens.) Tj
+T*
+() Tj
+T*
+(9. Endpoint catalog - basic RAG) Tj
+T*
+(POST /api/Rag/Ingest) Tj
+T*
+(  Ingests plain text by chunking it, embedding it, and storing it in an Azure AI Search) Tj
+T*
+(index.) Tj
+T*
+(POST /api/Rag/AskQuestion) Tj
+T*
+(  Searches content ingested through the basic RAG flow and returns an answer with sources.) Tj
+T*
+() Tj
+T*
+(10. Endpoint catalog - Semantic Kernel agents) Tj
+T*
+(POST /api/Kernel/Chat) Tj
+T*
+(  Sends a prompt through Semantic Kernel; the model can automatically invoke registered) Tj
+T*
+(plugins.) Tj
+T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 2621 >>
+stream
+BT
+/F1 10 Tf
+54 738 Td
+14 TL
+(POST /api/Agent/Run) Tj
+T*
+(  Runs a project-management agent that can combine tool results into one response.) Tj
+T*
+(POST /api/Agent/RunCompanyDetails) Tj
+T*
+(  Runs an agent for company information, products, services, and contacts.) Tj
+T*
+(POST /api/Agent/RunProjectDetails) Tj
+T*
+(  Runs an agent for project status, architecture, and contact information.) Tj
+T*
+(POST /api/AgentV1/stream) Tj
+T*
+(  Runs the newer guarded agent and streams tokens and tool-call events as SSE.) Tj
+T*
+(POST /api/AgentV1/redteam) Tj
+T*
+(  Runs predefined agent safety tests; available only in the Development environment.) Tj
+T*
+() Tj
+T*
+(11. Endpoint catalog - prompt engineering) Tj
+T*
+(POST /api/Prompt/Review) Tj
+T*
+(  Reviews code and returns a structured code-review response.) Tj
+T*
+(POST /api/Prompt/Classify) Tj
+T*
+(  Classifies a bug as LOW, MEDIUM, HIGH, or CRITICAL using few-shot examples.) Tj
+T*
+(POST /api/Prompt/Analyze) Tj
+T*
+(  Analyzes code and requests a strict JSON response with verdict, issues, suggestions,) Tj
+T*
+(score, and summary.) Tj
+T*
+(POST /api/Prompt/Summarize) Tj
+T*
+(  Summarizes source code under Purpose, Flow, and Risks headings.) Tj
+T*
+(POST /api/Prompt/GenerateTests) Tj
+T*
+(  Generates xUnit tests for normal, boundary, invalid-input, and failure cases.) Tj
+T*
+() Tj
+T*
+(12. Endpoint catalog - function calling and operations) Tj
+T*
+(POST /api/Tool/Run) Tj
+T*
+(  Demonstrates direct Azure OpenAI function calling with sample weather and stock-price) Tj
+T*
+(tools.) Tj
+T*
+(GET /health) Tj
+T*
+(  Runs the configured health checks, including the Azure AI Search check.) Tj
+T*
+() Tj
+T*
+(13. Strengths) Tj
+T*
+(- Demonstrates chat, RAG, agents, Semantic Kernel, direct tool calling, and streaming in one) Tj
+T*
+(API.) Tj
+T*
+(- Provides document citations using file and page metadata.) Tj
+T*
+(- Separates controllers, services, interfaces, models, tools, and guards.) Tj
+T*
+(- Includes logging, global exception handling, health checks, and agent safety limits.) Tj
+T*
+() Tj
+T*
+(14. Production improvements to discuss) Tj
+T*
+(- Store Azure credentials in Key Vault or use managed identity; do not commit secrets to) Tj
+T*
+(configuration.) Tj
+T*
+(- Add authentication, authorization, tenant isolation, and per-user document access) Tj
+T*
+(controls.) Tj
+T*
+(- Move conversation history from process memory to Redis or a database for scale-out) Tj
+T*
+(deployments.) Tj
+T*
+(- Add rate limiting, retries, timeouts, token-cost monitoring, tracing, and search-quality) Tj
+T*
+(metrics.) Tj
+T*
+(- Add malware scanning and stronger content validation for uploaded files.) Tj
+T*
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 650 >>
+stream
+BT
+/F1 10 Tf
+54 738 Td
+14 TL
+(- Consolidate or clearly separate the legacy/basic RAG flow and the newer PDF document flow.) Tj
+T*
+() Tj
+T*
+(15. Suggested closing statement) Tj
+T*
+(The main value of DocAskAPI is that it demonstrates a grounded AI application rather than a) Tj
+T*
+(simple chatbot.) Tj
+T*
+(Azure AI Search retrieves enterprise content, Azure OpenAI generates answers from that) Tj
+T*
+(context, and citations) Tj
+T*
+(make the result more explainable. The next production priorities would be secret management,) Tj
+T*
+(authentication,) Tj
+T*
+(distributed conversation storage, tenant isolation, rate limiting, and observability.) Tj
+T*
+ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000136 00000 n 
+0000000206 00000 n 
+0000000332 00000 n 
+0000003141 00000 n 
+0000003267 00000 n 
+0000005873 00000 n 
+0000006000 00000 n 
+0000008673 00000 n 
+0000008801 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+9503
+%%EOF

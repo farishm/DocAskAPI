@@ -1,0 +1,792 @@
+2026-11-23 00:00:46.096 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Conversation/stream - application/json 121
+2026-11-23 00:00:46.146 +00:00 [INF] CORS policy execution failed.
+2026-11-23 00:00:46.146 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 00:00:46.146 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.ConversationController.Stream (AItrialAPI001)'
+2026-11-23 00:00:46.147 +00:00 [INF] Route matched with {action = "Stream", controller = "Conversation"}. Executing controller action with signature System.Threading.Tasks.Task Stream(ConversationRequest, System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.ConversationController (AItrialAPI001).
+2026-11-23 00:00:58.298 +00:00 [INF] Executed action AItrialAPI001.Controllers.ConversationController.Stream (AItrialAPI001) in 12150.3212ms
+2026-11-23 00:00:58.298 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.ConversationController.Stream (AItrialAPI001)'
+2026-11-23 00:00:58.299 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Conversation/stream - 200 null text/event-stream 12202.5219ms
+2026-11-23 00:53:58.811 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/api/Documents - null null
+2026-11-23 00:53:58.813 +00:00 [INF] CORS policy execution successful.
+2026-11-23 00:53:58.813 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.List (AItrialAPI001)'
+2026-11-23 00:53:58.820 +00:00 [INF] Route matched with {action = "List", controller = "Documents"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult List() on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 00:53:58.826 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+OrderedIterator`2[[AItrialAPI001.Interfaces.DocumentInfo, AItrialAPI001, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-11-23 00:53:58.850 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.List (AItrialAPI001) in 29.7753ms
+2026-11-23 00:53:58.850 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.List (AItrialAPI001)'
+2026-11-23 00:53:58.850 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/api/Documents - 200 null application/json; charset=utf-8 39.3905ms
+2026-11-23 00:53:58.854 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/api/Documents - null null
+2026-11-23 00:53:58.854 +00:00 [INF] CORS policy execution successful.
+2026-11-23 00:53:58.855 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.List (AItrialAPI001)'
+2026-11-23 00:53:58.855 +00:00 [INF] Route matched with {action = "List", controller = "Documents"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult List() on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 00:53:58.855 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+OrderedIterator`2[[AItrialAPI001.Interfaces.DocumentInfo, AItrialAPI001, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-11-23 00:53:58.856 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.List (AItrialAPI001) in 0.7499ms
+2026-11-23 00:53:58.856 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.List (AItrialAPI001)'
+2026-11-23 00:53:58.856 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/api/Documents - 200 null application/json; charset=utf-8 2.1244ms
+2026-11-23 22:07:55.279 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/favicon.svg - null null
+2026-11-23 22:07:55.285 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-11-23 22:07:55.295 +00:00 [INF] Sending file with download name ''.
+2026-11-23 22:07:55.297 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-11-23 22:07:55.298 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/favicon.svg - 304 null null 20.4928ms
+2026-11-23 22:08:13.495 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/health - null null
+2026-11-23 22:08:13.525 +00:00 [INF] Executing endpoint 'Health checks'
+2026-11-23 22:08:14.291 +00:00 [ERR] Azure AI Search health check failed.
+Azure.RequestFailedException: The given API key doesn't match service's internal, primary or secondary keys.
+Status: 403 (Forbidden)
+
+Content:
+{"error":{"code":"","message":"The given API key doesn't match service's internal, primary or secondary keys."}}
+
+Headers:
+Strict-Transport-Security: REDACTED
+Preference-Applied: REDACTED
+client-request-id: e276007a-3db7-4432-9a3f-4698724e8320
+x-ms-client-request-id: e276007a-3db7-4432-9a3f-4698724e8320
+request-id: e276007a-3db7-4432-9a3f-4698724e8320
+elapsed-time: 8
+Date: Mon, 23 Nov 2026 22:08:11 GMT
+Content-Length: 112
+Content-Type: application/json; charset=utf-8
+Content-Language: REDACTED
+
+   at Azure.Search.Documents.ClientPipelineExtensions.ProcessMessageAsync(HttpPipeline pipeline, HttpMessage message, RequestContext context)
+   at Azure.Search.Documents.Indexes.SearchIndexClient.GetIndexAsync(String indexName, RequestContext context)
+   at Azure.Search.Documents.Indexes.SearchIndexClient.GetIndexAsync(String indexName, CancellationToken cancellationToken)
+   at AItrialAPI001.Health.AzureSearchHealthCheck.CheckHealthAsync(HealthCheckContext context, CancellationToken cancellationToken) in C:\Dev\AIDev\AItrialAPI001\AItrialAPI001\Health\AzureSearchHealthCheck.cs:line 55
+2026-11-23 22:08:14.403 +00:00 [ERR] Health check azure-search with status "Unhealthy" completed after 820.5031ms with message 'Azure AI Search is unavailable.'
+Azure.RequestFailedException: The given API key doesn't match service's internal, primary or secondary keys.
+Status: 403 (Forbidden)
+
+Content:
+{"error":{"code":"","message":"The given API key doesn't match service's internal, primary or secondary keys."}}
+
+Headers:
+Strict-Transport-Security: REDACTED
+Preference-Applied: REDACTED
+client-request-id: e276007a-3db7-4432-9a3f-4698724e8320
+x-ms-client-request-id: e276007a-3db7-4432-9a3f-4698724e8320
+request-id: e276007a-3db7-4432-9a3f-4698724e8320
+elapsed-time: 8
+Date: Mon, 23 Nov 2026 22:08:11 GMT
+Content-Length: 112
+Content-Type: application/json; charset=utf-8
+Content-Language: REDACTED
+
+   at Azure.Search.Documents.ClientPipelineExtensions.ProcessMessageAsync(HttpPipeline pipeline, HttpMessage message, RequestContext context)
+   at Azure.Search.Documents.Indexes.SearchIndexClient.GetIndexAsync(String indexName, RequestContext context)
+   at Azure.Search.Documents.Indexes.SearchIndexClient.GetIndexAsync(String indexName, CancellationToken cancellationToken)
+   at AItrialAPI001.Health.AzureSearchHealthCheck.CheckHealthAsync(HealthCheckContext context, CancellationToken cancellationToken) in C:\Dev\AIDev\AItrialAPI001\AItrialAPI001\Health\AzureSearchHealthCheck.cs:line 55
+2026-11-23 22:08:14.435 +00:00 [INF] Executed endpoint 'Health checks'
+2026-11-23 22:08:14.436 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/health - 503 null text/plain 941.5054ms
+2026-11-23 22:10:32.371 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 22:10:32.372 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 22:10:32.373 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 22:10:32.384 +00:00 [INF] Indexed document list requested.
+2026-11-23 22:10:33.166 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[AItrialAPI001.Interfaces.IndexedDocumentSummary, AItrialAPI001, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-23 22:10:33.168 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001) in 795.4388ms
+2026-11-23 22:10:33.169 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 22:10:33.169 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 798.6468ms
+2026-11-23 22:10:33.190 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 22:10:33.191 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 22:10:33.192 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 22:10:33.193 +00:00 [INF] Indexed document list requested.
+2026-11-23 22:10:33.460 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[AItrialAPI001.Interfaces.IndexedDocumentSummary, AItrialAPI001, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-23 22:10:33.461 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001) in 268.5963ms
+2026-11-23 22:10:33.461 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 22:10:33.463 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 272.687ms
+2026-11-23 22:10:53.843 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/rag - application/json 49
+2026-11-23 22:10:53.844 +00:00 [INF] CORS policy execution failed.
+2026-11-23 22:10:53.845 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 22:10:53.845 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.AskQuestionRag (AItrialAPI001)'
+2026-11-23 22:10:53.909 +00:00 [INF] Route matched with {action = "AskQuestionRag", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AskQuestionRag(AskRequest) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 22:10:53.927 +00:00 [INF] Cross-document RAG question requested.
+2026-11-23 22:10:56.816 +00:00 [INF] Cross-document RAG question completed with 3 sources.
+2026-11-23 22:10:56.819 +00:00 [INF] Executing OkObjectResult, writing value of type 'AItrialAPI001.Models.RagModel+AskResponse'.
+2026-11-23 22:10:56.824 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.AskQuestionRag (AItrialAPI001) in 2915.1169ms
+2026-11-23 22:10:56.824 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.AskQuestionRag (AItrialAPI001)'
+2026-11-23 22:10:56.825 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/rag - 200 null application/json; charset=utf-8 2982.0377ms
+2026-11-23 22:11:46.004 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/rag - application/json 49
+2026-11-23 22:11:46.010 +00:00 [INF] CORS policy execution failed.
+2026-11-23 22:11:46.010 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 22:11:46.010 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.AskQuestionRag (AItrialAPI001)'
+2026-11-23 22:11:46.011 +00:00 [INF] Route matched with {action = "AskQuestionRag", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AskQuestionRag(AskRequest) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 22:11:46.012 +00:00 [INF] Cross-document RAG question requested.
+2026-11-23 22:11:48.107 +00:00 [INF] Cross-document RAG question completed with 3 sources.
+2026-11-23 22:11:48.107 +00:00 [INF] Executing OkObjectResult, writing value of type 'AItrialAPI001.Models.RagModel+AskResponse'.
+2026-11-23 22:11:48.108 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.AskQuestionRag (AItrialAPI001) in 2097.3036ms
+2026-11-23 22:11:48.109 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.AskQuestionRag (AItrialAPI001)'
+2026-11-23 22:11:48.109 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/rag - 200 null application/json; charset=utf-8 2105.5791ms
+2026-11-23 22:13:08.519 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar - null null
+2026-11-23 22:13:08.878 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 22:13:08.893 +00:00 [INF] Executing RedirectResult, redirecting to scalar/.
+2026-11-23 22:13:08.897 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 22:13:08.944 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/ - null null
+2026-11-23 22:13:08.957 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 22:13:08.977 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar - 302 null null 495.6832ms
+2026-11-23 22:13:09.460 +00:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-11-23 22:13:09.514 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 22:13:09.516 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/ - 200 null text/html 572.8899ms
+2026-11-23 22:13:09.520 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/scalar.js - null null
+2026-11-23 22:13:09.520 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/scalar.aspnetcore.js - null null
+2026-11-23 22:13:09.542 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-23 22:13:09.542 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/_vs/browserLink - null null
+2026-11-23 22:13:09.545 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-11-23 22:13:09.550 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/_framework/aspnetcore-browser-refresh.js - 200 14931 application/javascript; charset=utf-8 6.983ms
+2026-11-23 22:13:09.551 +00:00 [INF] CORS policy execution failed.
+2026-11-23 22:13:09.552 +00:00 [INF] Request origin https://localhost:44344 does not have permission to access the resource.
+2026-11-23 22:13:09.556 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-11-23 22:13:09.565 +00:00 [INF] Sending file with download name ''.
+2026-11-23 22:13:09.582 +00:00 [INF] Sending file with download name ''.
+2026-11-23 22:13:09.582 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-11-23 22:13:09.583 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-11-23 22:13:09.584 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/scalar.aspnetcore.js - 304 null null 64.3885ms
+2026-11-23 22:13:09.584 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/scalar.js - 304 null null 64.4821ms
+2026-11-23 22:13:09.627 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/_vs/browserLink - 200 null text/javascript; charset=UTF-8 85.4071ms
+2026-11-23 22:13:09.703 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/openapi/v1.json - null null
+2026-11-23 22:13:09.705 +00:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-11-23 22:13:09.771 +00:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-11-23 22:13:09.779 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/openapi/v1.json - 200 null application/json;charset=utf-8 76.0895ms
+2026-11-23 22:13:21.039 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/rag - application/json 49
+2026-11-23 22:13:21.043 +00:00 [INF] CORS policy execution failed.
+2026-11-23 22:13:21.043 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 22:13:21.044 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.AskQuestionRag (AItrialAPI001)'
+2026-11-23 22:13:21.143 +00:00 [INF] Route matched with {action = "AskQuestionRag", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AskQuestionRag(AskRequest) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 22:13:21.327 +00:00 [INF] Cross-document RAG question requested.
+2026-11-23 22:13:23.760 +00:00 [INF] Executing ObjectResult, writing value of type '<>f__AnonymousType6`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-11-23 22:13:23.803 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.AskQuestionRag (AItrialAPI001) in 2644.2148ms
+2026-11-23 22:13:23.803 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.AskQuestionRag (AItrialAPI001)'
+2026-11-23 22:13:23.809 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/rag - 500 null application/json; charset=utf-8 2769.8199ms
+2026-11-23 22:15:02.534 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 22:15:02.540 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 22:15:02.560 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 22:15:02.564 +00:00 [INF] Indexed document list requested.
+2026-11-23 22:15:22.376 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001) in 19814.979ms
+2026-11-23 22:15:22.377 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 22:15:31.234 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 22:15:31.235 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 22:15:31.235 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 22:15:31.235 +00:00 [INF] Indexed document list requested.
+2026-11-23 22:15:31.230 +00:00 [ERR] Unhandled exception for GET /api/Documents/ListDocuments. TraceId: 4000007b-0000-fa00-b63f-84710c7967bb
+Azure.RequestFailedException: The given API key doesn't match service's internal, primary or secondary keys.
+Status: 403 (Forbidden)
+
+Content:
+{"error":{"code":"","message":"The given API key doesn't match service's internal, primary or secondary keys."}}
+
+Headers:
+Strict-Transport-Security: REDACTED
+client-request-id: 20d046ff-c364-4dcb-8cd6-0c1f6d7d0ccd
+x-ms-client-request-id: 20d046ff-c364-4dcb-8cd6-0c1f6d7d0ccd
+request-id: 20d046ff-c364-4dcb-8cd6-0c1f6d7d0ccd
+elapsed-time: 25
+Date: Mon, 23 Nov 2026 22:15:01 GMT
+Content-Length: 112
+Content-Type: application/json; charset=utf-8
+Content-Language: REDACTED
+
+   at Azure.Search.Documents.SearchClient.SearchInternal[T](SearchOptions options, String operationName, Boolean async, CancellationToken cancellationToken, Func`3 deserializeResult)
+   at Azure.Search.Documents.SearchClient.SearchInternal[T](SearchOptions options, String operationName, Boolean async, CancellationToken cancellationToken)
+   at Azure.Search.Documents.SearchClient.SearchInternal[T](String searchText, SearchOptions options, Boolean async, CancellationToken cancellationToken)
+   at Azure.Search.Documents.SearchClient.SearchAsync[T](String searchText, SearchOptions options, CancellationToken cancellationToken)
+   at AItrialAPI001.Services.DocumentService.GetIndexedDocumentsAsync(CancellationToken ct) in C:\Dev\AIDev\AItrialAPI001\AItrialAPI001\Services\DocumentService.cs:line 374
+   at AItrialAPI001.Controllers.DocumentsController.ListIndexed(CancellationToken ct) in C:\Dev\AIDev\AItrialAPI001\AItrialAPI001\Controllers\DocumentController.cs:line 72
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-11-23 22:15:31.274 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 500 null application/json; charset=utf-8 28740.6088ms
+2026-11-23 22:15:32.970 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001) in 1734.8137ms
+2026-11-23 22:15:32.971 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 22:15:34.044 +00:00 [ERR] Unhandled exception for GET /api/Documents/ListDocuments. TraceId: 4000006f-0002-fa00-b63f-84710c7967bb
+Azure.RequestFailedException: The given API key doesn't match service's internal, primary or secondary keys.
+Status: 403 (Forbidden)
+
+Content:
+{"error":{"code":"","message":"The given API key doesn't match service's internal, primary or secondary keys."}}
+
+Headers:
+Strict-Transport-Security: REDACTED
+client-request-id: 7ac343d9-2da7-4537-84cb-3379f3edc08f
+x-ms-client-request-id: 7ac343d9-2da7-4537-84cb-3379f3edc08f
+request-id: 7ac343d9-2da7-4537-84cb-3379f3edc08f
+elapsed-time: 19
+Date: Mon, 23 Nov 2026 22:15:28 GMT
+Content-Length: 112
+Content-Type: application/json; charset=utf-8
+Content-Language: REDACTED
+
+   at Azure.Search.Documents.SearchClient.SearchInternal[T](SearchOptions options, String operationName, Boolean async, CancellationToken cancellationToken, Func`3 deserializeResult)
+   at Azure.Search.Documents.SearchClient.SearchInternal[T](SearchOptions options, String operationName, Boolean async, CancellationToken cancellationToken)
+   at Azure.Search.Documents.SearchClient.SearchInternal[T](String searchText, SearchOptions options, Boolean async, CancellationToken cancellationToken)
+   at Azure.Search.Documents.SearchClient.SearchAsync[T](String searchText, SearchOptions options, CancellationToken cancellationToken)
+   at AItrialAPI001.Services.DocumentService.GetIndexedDocumentsAsync(CancellationToken ct) in C:\Dev\AIDev\AItrialAPI001\AItrialAPI001\Services\DocumentService.cs:line 374
+   at AItrialAPI001.Controllers.DocumentsController.ListIndexed(CancellationToken ct) in C:\Dev\AIDev\AItrialAPI001\AItrialAPI001\Controllers\DocumentController.cs:line 72
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-11-23 22:15:34.048 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 500 null application/json; charset=utf-8 2818.672ms
+2026-11-23 22:16:43.486 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 22:16:43.489 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 22:16:43.490 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 22:16:43.490 +00:00 [INF] Indexed document list requested.
+2026-11-23 22:17:05.449 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar - null null
+2026-11-23 22:17:05.804 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 22:17:05.817 +00:00 [INF] Executing RedirectResult, redirecting to scalar/.
+2026-11-23 22:17:05.820 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 22:17:05.895 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/ - null null
+2026-11-23 22:17:05.906 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 22:17:05.913 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar - 302 null null 484.8104ms
+2026-11-23 22:17:06.269 +00:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-11-23 22:17:06.345 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 22:17:06.348 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/ - 200 null text/html 454.8079ms
+2026-11-23 22:17:06.355 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/scalar.js - null null
+2026-11-23 22:17:06.355 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-23 22:17:06.355 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/scalar.aspnetcore.js - null null
+2026-11-23 22:17:06.355 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/_vs/browserLink - null null
+2026-11-23 22:17:06.359 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-11-23 22:17:06.365 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/_framework/aspnetcore-browser-refresh.js - 200 14931 application/javascript; charset=utf-8 9.3765ms
+2026-11-23 22:17:06.366 +00:00 [INF] CORS policy execution failed.
+2026-11-23 22:17:06.366 +00:00 [INF] Request origin https://localhost:44344 does not have permission to access the resource.
+2026-11-23 22:17:06.398 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-11-23 22:17:06.402 +00:00 [INF] Sending file with download name ''.
+2026-11-23 22:17:06.402 +00:00 [INF] Sending file with download name ''.
+2026-11-23 22:17:06.408 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-11-23 22:17:06.408 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-11-23 22:17:06.409 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/scalar.aspnetcore.js - 304 null null 54.5872ms
+2026-11-23 22:17:06.409 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/scalar.js - 304 null null 54.5675ms
+2026-11-23 22:17:06.478 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/_vs/browserLink - 200 null text/javascript; charset=UTF-8 122.9789ms
+2026-11-23 22:17:06.554 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/openapi/v1.json - null null
+2026-11-23 22:17:06.555 +00:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-11-23 22:17:06.619 +00:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-11-23 22:17:06.628 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/openapi/v1.json - 200 null application/json;charset=utf-8 73.1337ms
+2026-11-23 22:17:12.921 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 22:17:12.924 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 22:17:13.015 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 22:17:13.157 +00:00 [INF] Indexed document list requested.
+2026-11-23 22:17:14.356 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[AItrialAPI001.Interfaces.IndexedDocumentSummary, AItrialAPI001, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-23 22:17:14.383 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001) in 1356.3431ms
+2026-11-23 22:17:14.384 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 22:17:14.385 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 1464.0624ms
+2026-11-23 22:17:14.389 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 22:17:14.394 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 22:17:14.395 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 22:17:14.396 +00:00 [INF] Indexed document list requested.
+2026-11-23 22:17:14.667 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[AItrialAPI001.Interfaces.IndexedDocumentSummary, AItrialAPI001, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-23 22:17:14.668 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001) in 272.9989ms
+2026-11-23 22:17:14.669 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 22:17:14.670 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 281.1587ms
+2026-11-23 22:28:22.274 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/ragStream - application/json 139
+2026-11-23 22:28:22.277 +00:00 [INF] CORS policy execution failed.
+2026-11-23 22:28:22.277 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 22:28:22.279 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.AskQuestionRagStream (AItrialAPI001)'
+2026-11-23 22:28:22.334 +00:00 [INF] Route matched with {action = "AskQuestionRagStream", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AskQuestionRagStream(AskRequest, System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 22:28:25.006 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.AskQuestionRagStream (AItrialAPI001) in 2671.7883ms
+2026-11-23 22:28:25.007 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.AskQuestionRagStream (AItrialAPI001)'
+2026-11-23 22:28:25.009 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/ragStream - 200 null text/event-stream 2736.2846ms
+2026-11-23 22:29:12.418 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/ragStream - application/json 82
+2026-11-23 22:29:12.421 +00:00 [INF] CORS policy execution failed.
+2026-11-23 22:29:12.422 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 22:29:12.422 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.AskQuestionRagStream (AItrialAPI001)'
+2026-11-23 22:29:12.422 +00:00 [INF] Route matched with {action = "AskQuestionRagStream", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AskQuestionRagStream(AskRequest, System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 22:29:13.270 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.AskQuestionRagStream (AItrialAPI001) in 846.7701ms
+2026-11-23 22:29:13.270 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.AskQuestionRagStream (AItrialAPI001)'
+2026-11-23 22:29:13.271 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/ragStream - 200 null text/event-stream 854.548ms
+2026-11-23 22:54:05.004 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar - null null
+2026-11-23 22:54:05.266 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 22:54:05.277 +00:00 [INF] Executing RedirectResult, redirecting to scalar/.
+2026-11-23 22:54:05.279 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 22:54:05.303 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/ - null null
+2026-11-23 22:54:05.310 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 22:54:05.320 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar - 302 null null 333.9473ms
+2026-11-23 22:54:05.504 +00:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-11-23 22:54:05.532 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 22:54:05.535 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/ - 200 null text/html 232.3528ms
+2026-11-23 22:54:05.558 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/scalar.js - null null
+2026-11-23 22:54:05.558 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-23 22:54:05.558 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/_vs/browserLink - null null
+2026-11-23 22:54:05.558 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/scalar.aspnetcore.js - null null
+2026-11-23 22:54:05.561 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-11-23 22:54:05.565 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/_framework/aspnetcore-browser-refresh.js - 200 14931 application/javascript; charset=utf-8 5.8587ms
+2026-11-23 22:54:05.567 +00:00 [INF] CORS policy execution failed.
+2026-11-23 22:54:05.567 +00:00 [INF] Request origin https://localhost:44344 does not have permission to access the resource.
+2026-11-23 22:54:05.570 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-11-23 22:54:05.575 +00:00 [INF] Sending file with download name ''.
+2026-11-23 22:54:05.578 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-11-23 22:54:05.580 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/scalar.aspnetcore.js - 304 null null 22.2489ms
+2026-11-23 22:54:05.582 +00:00 [INF] Sending file with download name ''.
+2026-11-23 22:54:05.582 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-11-23 22:54:05.583 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/scalar.js - 304 null null 24.8542ms
+2026-11-23 22:54:05.608 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/_vs/browserLink - 200 null text/javascript; charset=UTF-8 49.8683ms
+2026-11-23 22:54:05.692 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/openapi/v1.json - null null
+2026-11-23 22:54:05.693 +00:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-11-23 22:54:05.733 +00:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-11-23 22:54:05.737 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/openapi/v1.json - 200 null application/json;charset=utf-8 45.5024ms
+2026-11-23 23:17:37.678 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar - null null
+2026-11-23 23:17:38.010 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 23:17:38.021 +00:00 [INF] Executing RedirectResult, redirecting to scalar/.
+2026-11-23 23:17:38.023 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 23:17:38.101 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/ - null null
+2026-11-23 23:17:38.106 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 23:17:38.119 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar - 302 null null 464.1063ms
+2026-11-23 23:17:38.312 +00:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-11-23 23:17:38.343 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 23:17:38.347 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/ - 200 null text/html 246.5335ms
+2026-11-23 23:17:38.354 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/scalar.js - null null
+2026-11-23 23:17:38.354 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/scalar.aspnetcore.js - null null
+2026-11-23 23:17:38.355 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-23 23:17:38.356 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-11-23 23:17:38.360 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/_framework/aspnetcore-browser-refresh.js - 200 14931 application/javascript; charset=utf-8 4.3453ms
+2026-11-23 23:17:38.363 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/_vs/browserLink - null null
+2026-11-23 23:17:38.364 +00:00 [INF] CORS policy execution failed.
+2026-11-23 23:17:38.365 +00:00 [INF] Request origin https://localhost:44344 does not have permission to access the resource.
+2026-11-23 23:17:38.366 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-11-23 23:17:38.371 +00:00 [INF] Sending file with download name ''.
+2026-11-23 23:17:38.375 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-11-23 23:17:38.376 +00:00 [INF] Sending file with download name ''.
+2026-11-23 23:17:38.377 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-11-23 23:17:38.378 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/scalar.js - 304 null null 23.9881ms
+2026-11-23 23:17:38.378 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/scalar.aspnetcore.js - 304 null null 23.9882ms
+2026-11-23 23:17:38.460 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/_vs/browserLink - 200 null text/javascript; charset=UTF-8 97.1873ms
+2026-11-23 23:17:38.542 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/openapi/v1.json - null null
+2026-11-23 23:17:38.544 +00:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-11-23 23:17:38.623 +00:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-11-23 23:17:38.631 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/openapi/v1.json - 200 null application/json;charset=utf-8 89.7414ms
+2026-11-23 23:17:53.086 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 23:17:53.088 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 23:17:53.181 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 23:17:53.322 +00:00 [INF] Indexed document list requested.
+2026-11-23 23:17:54.148 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[AItrialAPI001.Interfaces.IndexedDocumentSummary, AItrialAPI001, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-23 23:17:54.172 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001) in 978.1765ms
+2026-11-23 23:17:54.173 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 23:17:54.173 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 1087.7907ms
+2026-11-23 23:17:54.175 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 23:17:54.178 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 23:17:54.178 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 23:17:54.179 +00:00 [INF] Indexed document list requested.
+2026-11-23 23:17:54.366 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[AItrialAPI001.Interfaces.IndexedDocumentSummary, AItrialAPI001, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-23 23:17:54.367 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001) in 188.8922ms
+2026-11-23 23:17:54.368 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 23:17:54.369 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 193.974ms
+2026-11-23 23:18:17.800 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Documents/Upload - multipart/form-data; boundary=----WebKitFormBoundary5A68Fcu3g9rf0aFF 192969
+2026-11-23 23:18:17.802 +00:00 [INF] CORS policy execution failed.
+2026-11-23 23:18:17.803 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 23:18:17.803 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.Upload (AItrialAPI001)'
+2026-11-23 23:18:17.828 +00:00 [INF] Route matched with {action = "Upload", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Upload(Microsoft.AspNetCore.Http.IFormFile, System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 23:18:17.909 +00:00 [INF] Document upload request received for CollegeAPIDiagram.pdf.
+2026-11-23 23:18:31.751 +00:00 [INF] Document 3c4fa51a uploaded successfully with 1 chunks.
+2026-11-23 23:18:31.752 +00:00 [INF] Executing OkObjectResult, writing value of type 'AItrialAPI001.Interfaces.DocumentInfo'.
+2026-11-23 23:18:31.771 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.Upload (AItrialAPI001) in 13943.0002ms
+2026-11-23 23:18:31.772 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.Upload (AItrialAPI001)'
+2026-11-23 23:18:31.775 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Documents/Upload - 200 null application/json; charset=utf-8 13974.3487ms
+2026-11-23 23:18:31.789 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 23:18:31.789 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 23:18:31.789 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 23:18:31.790 +00:00 [INF] Indexed document list requested.
+2026-11-23 23:18:31.971 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[AItrialAPI001.Interfaces.IndexedDocumentSummary, AItrialAPI001, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-23 23:18:31.972 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001) in 182.3142ms
+2026-11-23 23:18:31.972 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 23:18:31.973 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 184.8349ms
+2026-11-23 23:18:42.466 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 23:18:42.467 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 23:18:42.468 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 23:18:42.468 +00:00 [INF] Indexed document list requested.
+2026-11-23 23:18:42.638 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[AItrialAPI001.Interfaces.IndexedDocumentSummary, AItrialAPI001, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-23 23:18:42.639 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001) in 170.7152ms
+2026-11-23 23:18:42.639 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 23:18:42.640 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 174.0195ms
+2026-11-23 23:19:11.654 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/rag - application/json 48
+2026-11-23 23:19:11.655 +00:00 [INF] CORS policy execution failed.
+2026-11-23 23:19:11.655 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 23:19:11.656 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.AskQuestionRag (AItrialAPI001)'
+2026-11-23 23:19:11.675 +00:00 [INF] Route matched with {action = "AskQuestionRag", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AskQuestionRag(AskRequest) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 23:19:11.735 +00:00 [INF] Cross-document RAG question requested.
+2026-11-23 23:19:14.177 +00:00 [INF] Cross-document RAG question completed with 3 sources.
+2026-11-23 23:19:14.179 +00:00 [INF] Executing OkObjectResult, writing value of type 'AItrialAPI001.Models.RagModel+AskResponse'.
+2026-11-23 23:19:14.184 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.AskQuestionRag (AItrialAPI001) in 2508.0404ms
+2026-11-23 23:19:14.184 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.AskQuestionRag (AItrialAPI001)'
+2026-11-23 23:19:14.185 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/rag - 200 null application/json; charset=utf-8 2531.93ms
+2026-11-23 23:19:41.961 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 23:19:41.962 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 23:19:41.962 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 23:19:41.962 +00:00 [INF] Indexed document list requested.
+2026-11-23 23:19:42.243 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[AItrialAPI001.Interfaces.IndexedDocumentSummary, AItrialAPI001, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-23 23:19:42.244 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001) in 281.8673ms
+2026-11-23 23:19:42.244 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 23:19:42.245 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 283.7665ms
+2026-11-23 23:19:42.257 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 23:19:42.257 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 23:19:42.258 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 23:19:42.258 +00:00 [INF] Indexed document list requested.
+2026-11-23 23:19:42.430 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[AItrialAPI001.Interfaces.IndexedDocumentSummary, AItrialAPI001, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-23 23:19:42.431 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001) in 172.9078ms
+2026-11-23 23:19:42.431 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 23:19:42.432 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 174.81ms
+2026-11-23 23:19:48.014 +00:00 [INF] Request starting HTTP/1.1 DELETE https://localhost:44344/api/Documents/3c4fa51a/Delete - null 0
+2026-11-23 23:19:48.015 +00:00 [INF] CORS policy execution failed.
+2026-11-23 23:19:48.015 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 23:19:48.015 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.Delete (AItrialAPI001)'
+2026-11-23 23:19:48.042 +00:00 [INF] Route matched with {action = "Delete", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(System.String) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 23:19:48.048 +00:00 [INF] Document deletion requested for 3c4fa51a.
+2026-11-23 23:19:51.420 +00:00 [INF] Document deletion for 3c4fa51a returned true.
+2026-11-23 23:19:51.422 +00:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2026-11-23 23:19:51.422 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.Delete (AItrialAPI001) in 3379.8841ms
+2026-11-23 23:19:51.422 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.Delete (AItrialAPI001)'
+2026-11-23 23:19:51.422 +00:00 [INF] Request finished HTTP/1.1 DELETE https://localhost:44344/api/Documents/3c4fa51a/Delete - 204 null null 3408.0218ms
+2026-11-23 23:19:51.438 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 23:19:51.438 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 23:19:51.438 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 23:19:51.438 +00:00 [INF] Indexed document list requested.
+2026-11-23 23:19:51.609 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[AItrialAPI001.Interfaces.IndexedDocumentSummary, AItrialAPI001, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-23 23:19:51.610 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001) in 172.1319ms
+2026-11-23 23:19:51.610 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 23:19:51.611 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 173.0042ms
+2026-11-23 23:19:59.813 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 23:19:59.814 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 23:19:59.814 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 23:19:59.814 +00:00 [INF] Indexed document list requested.
+2026-11-23 23:19:59.983 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[AItrialAPI001.Interfaces.IndexedDocumentSummary, AItrialAPI001, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-23 23:19:59.984 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001) in 169.6554ms
+2026-11-23 23:19:59.984 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 23:19:59.985 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 171.5241ms
+2026-11-23 23:20:16.851 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/ragStream - application/json 49
+2026-11-23 23:20:16.853 +00:00 [INF] CORS policy execution failed.
+2026-11-23 23:20:16.853 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 23:20:16.854 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.AskQuestionRagStream (AItrialAPI001)'
+2026-11-23 23:20:16.868 +00:00 [INF] Route matched with {action = "AskQuestionRagStream", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AskQuestionRagStream(AskRequest, System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 23:20:22.750 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.AskQuestionRagStream (AItrialAPI001) in 5881.7871ms
+2026-11-23 23:20:22.751 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.AskQuestionRagStream (AItrialAPI001)'
+2026-11-23 23:20:22.751 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/ragStream - 200 null text/event-stream 5900.9269ms
+2026-11-23 23:20:45.841 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/ragStream - application/json 49
+2026-11-23 23:20:45.842 +00:00 [INF] CORS policy execution failed.
+2026-11-23 23:20:45.842 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 23:20:45.842 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.AskQuestionRagStream (AItrialAPI001)'
+2026-11-23 23:20:45.842 +00:00 [INF] Route matched with {action = "AskQuestionRagStream", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AskQuestionRagStream(AskRequest, System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 23:20:48.211 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.AskQuestionRagStream (AItrialAPI001) in 2368.6591ms
+2026-11-23 23:20:48.211 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.AskQuestionRagStream (AItrialAPI001)'
+2026-11-23 23:20:48.212 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/ragStream - 200 null text/event-stream 2371.2589ms
+2026-11-23 23:21:09.325 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 23:21:09.325 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 23:21:09.325 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 23:21:09.325 +00:00 [INF] Indexed document list requested.
+2026-11-23 23:21:09.564 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[AItrialAPI001.Interfaces.IndexedDocumentSummary, AItrialAPI001, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-23 23:21:09.565 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001) in 240.102ms
+2026-11-23 23:21:09.565 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-23 23:21:09.566 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 241.9254ms
+2026-11-23 23:21:19.621 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Documents/721e9ef4/askDocument/stream - application/json 55
+2026-11-23 23:21:19.623 +00:00 [INF] CORS policy execution failed.
+2026-11-23 23:21:19.623 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 23:21:19.623 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.AskDocumenStream (AItrialAPI001)'
+2026-11-23 23:21:19.639 +00:00 [INF] Route matched with {action = "AskDocumenStream", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task AskDocumenStream(System.String, AskDocumentRequest, System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 23:21:19.648 +00:00 [INF] Document answer stream requested for 721e9ef4.
+2026-11-23 23:21:19.984 +00:00 [INF] Document search returned 5 sources for 721e9ef4.
+2026-11-23 23:21:19.991 +00:00 [INF] Document answer stream completed for 721e9ef4.
+2026-11-23 23:21:20.870 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.871 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.872 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.872 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.873 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.873 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.873 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.874 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.874 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.875 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.875 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.876 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.876 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.877 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.877 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.878 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.878 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.878 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.878 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.878 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.878 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.879 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.879 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.879 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.879 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.879 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.879 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.879 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.879 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.880 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.880 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.880 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.880 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.880 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.880 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.880 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.880 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.880 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.880 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.881 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.881 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:21:20.881 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:21:20.902 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.AskDocumenStream (AItrialAPI001) in 1262.7617ms
+2026-11-23 23:21:20.903 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.AskDocumenStream (AItrialAPI001)'
+2026-11-23 23:21:20.903 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Documents/721e9ef4/askDocument/stream - 200 null text/event-stream 1282.349ms
+2026-11-23 23:21:30.826 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/AgentV1/stream - application/json 77
+2026-11-23 23:21:30.827 +00:00 [INF] CORS policy execution failed.
+2026-11-23 23:21:30.828 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 23:21:30.829 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.AgentV1Controller.Stream (AItrialAPI001)'
+2026-11-23 23:21:30.852 +00:00 [INF] Route matched with {action = "Stream", controller = "AgentV1"}. Executing controller action with signature System.Threading.Tasks.Task Stream(AgentRequest, System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.AgentV1Controller (AItrialAPI001).
+2026-11-23 23:21:30.890 +00:00 [INF] Agent stream request received with 1 messages.
+2026-11-23 23:21:33.706 +00:00 [INF] Agent stream request completed.
+2026-11-23 23:21:33.706 +00:00 [INF] Executed action AItrialAPI001.Controllers.AgentV1Controller.Stream (AItrialAPI001) in 2854.4077ms
+2026-11-23 23:21:33.707 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.AgentV1Controller.Stream (AItrialAPI001)'
+2026-11-23 23:21:33.707 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/AgentV1/stream - 200 null text/event-stream 2881.0536ms
+2026-11-23 23:22:16.550 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/rag - application/json 49
+2026-11-23 23:22:16.550 +00:00 [INF] CORS policy execution failed.
+2026-11-23 23:22:16.550 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 23:22:16.550 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.AskQuestionRag (AItrialAPI001)'
+2026-11-23 23:22:16.550 +00:00 [INF] Route matched with {action = "AskQuestionRag", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AskQuestionRag(AskRequest) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 23:22:16.551 +00:00 [INF] Cross-document RAG question requested.
+2026-11-23 23:22:18.213 +00:00 [INF] Cross-document RAG question completed with 3 sources.
+2026-11-23 23:22:18.214 +00:00 [INF] Executing OkObjectResult, writing value of type 'AItrialAPI001.Models.RagModel+AskResponse'.
+2026-11-23 23:22:18.215 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.AskQuestionRag (AItrialAPI001) in 1664.1039ms
+2026-11-23 23:22:18.215 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.AskQuestionRag (AItrialAPI001)'
+2026-11-23 23:22:18.215 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/rag - 200 null application/json; charset=utf-8 1665.8785ms
+2026-11-23 23:22:33.843 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/ragStream - application/json 49
+2026-11-23 23:22:33.844 +00:00 [INF] CORS policy execution failed.
+2026-11-23 23:22:33.844 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 23:22:33.844 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.AskQuestionRagStream (AItrialAPI001)'
+2026-11-23 23:22:33.844 +00:00 [INF] Route matched with {action = "AskQuestionRagStream", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AskQuestionRagStream(AskRequest, System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-23 23:22:35.940 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.AskQuestionRagStream (AItrialAPI001) in 2095.281ms
+2026-11-23 23:22:35.940 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.AskQuestionRagStream (AItrialAPI001)'
+2026-11-23 23:22:35.941 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/ragStream - 200 null text/event-stream 2097.4758ms
+2026-11-23 23:23:18.096 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/AgentV1/stream - application/json 77
+2026-11-23 23:23:18.097 +00:00 [INF] CORS policy execution failed.
+2026-11-23 23:23:18.097 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 23:23:18.098 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.AgentV1Controller.Stream (AItrialAPI001)'
+2026-11-23 23:23:18.098 +00:00 [INF] Route matched with {action = "Stream", controller = "AgentV1"}. Executing controller action with signature System.Threading.Tasks.Task Stream(AgentRequest, System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.AgentV1Controller (AItrialAPI001).
+2026-11-23 23:23:18.098 +00:00 [INF] Agent stream request received with 1 messages.
+2026-11-23 23:23:20.477 +00:00 [INF] Agent stream request completed.
+2026-11-23 23:23:20.478 +00:00 [INF] Executed action AItrialAPI001.Controllers.AgentV1Controller.Stream (AItrialAPI001) in 2379.9034ms
+2026-11-23 23:23:20.478 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.AgentV1Controller.Stream (AItrialAPI001)'
+2026-11-23 23:23:20.478 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/AgentV1/stream - 200 null text/event-stream 2382.1576ms
+2026-11-23 23:24:27.350 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Conversation/stream - application/json 121
+2026-11-23 23:24:27.351 +00:00 [INF] CORS policy execution failed.
+2026-11-23 23:24:27.351 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 23:24:27.351 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.ConversationController.Stream (AItrialAPI001)'
+2026-11-23 23:24:27.370 +00:00 [INF] Route matched with {action = "Stream", controller = "Conversation"}. Executing controller action with signature System.Threading.Tasks.Task Stream(ConversationRequest, System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.ConversationController (AItrialAPI001).
+2026-11-23 23:24:39.577 +00:00 [INF] Executed action AItrialAPI001.Controllers.ConversationController.Stream (AItrialAPI001) in 12207.0515ms
+2026-11-23 23:24:39.577 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.ConversationController.Stream (AItrialAPI001)'
+2026-11-23 23:24:39.578 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Conversation/stream - 200 null text/event-stream 12228.6684ms
+2026-11-23 23:36:20.109 +00:00 [INF] Now listening on: https://localhost:7043
+2026-11-23 23:36:20.140 +00:00 [INF] Now listening on: http://localhost:5238
+2026-11-23 23:36:20.210 +00:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-11-23 23:36:20.212 +00:00 [INF] Hosting environment: Development
+2026-11-23 23:36:20.213 +00:00 [INF] Content root path: C:\Dev\AIDev\DocAskAPI
+2026-11-23 23:36:35.026 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar - null null
+2026-11-23 23:36:35.209 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 23:36:35.217 +00:00 [INF] Executing RedirectResult, redirecting to scalar/.
+2026-11-23 23:36:35.219 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 23:36:35.247 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/ - null null
+2026-11-23 23:36:35.250 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 23:36:35.257 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar - 302 null null 245.5535ms
+2026-11-23 23:36:35.389 +00:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-11-23 23:36:35.418 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 23:36:35.421 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/ - 200 null text/html 175.1316ms
+2026-11-23 23:36:35.451 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-23 23:36:35.451 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/_vs/browserLink - null null
+2026-11-23 23:36:35.451 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/scalar.aspnetcore.js - null null
+2026-11-23 23:36:35.451 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/scalar.js - null null
+2026-11-23 23:36:35.454 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-11-23 23:36:35.457 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/_framework/aspnetcore-browser-refresh.js - 200 14923 application/javascript; charset=utf-8 31.6801ms
+2026-11-23 23:36:35.458 +00:00 [INF] CORS policy execution failed.
+2026-11-23 23:36:35.458 +00:00 [INF] Request origin https://localhost:44344 does not have permission to access the resource.
+2026-11-23 23:36:35.459 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-11-23 23:36:35.462 +00:00 [INF] Sending file with download name ''.
+2026-11-23 23:36:35.464 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-11-23 23:36:35.465 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/scalar.aspnetcore.js - 304 null null 13.1624ms
+2026-11-23 23:36:35.477 +00:00 [INF] Sending file with download name ''.
+2026-11-23 23:36:35.477 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-11-23 23:36:35.477 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/scalar.js - 304 null null 52.7818ms
+2026-11-23 23:36:35.502 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/_vs/browserLink - 200 null text/javascript; charset=UTF-8 50.0602ms
+2026-11-23 23:36:35.565 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/openapi/v1.json - null null
+2026-11-23 23:36:35.565 +00:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-11-23 23:36:35.592 +00:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-11-23 23:36:35.596 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/openapi/v1.json - 200 null application/json;charset=utf-8 31.6017ms
+2026-11-23 23:41:02.905 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar - null null
+2026-11-23 23:41:03.051 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 23:41:03.058 +00:00 [INF] Executing RedirectResult, redirecting to scalar/.
+2026-11-23 23:41:03.059 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 23:41:03.074 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/ - null null
+2026-11-23 23:41:03.078 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 23:41:03.087 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar - 302 null null 196.6371ms
+2026-11-23 23:41:03.200 +00:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-11-23 23:41:03.221 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-23 23:41:03.222 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/ - 200 null text/html 149.8889ms
+2026-11-23 23:41:03.251 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/scalar.js - null null
+2026-11-23 23:41:03.251 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/scalar.aspnetcore.js - null null
+2026-11-23 23:41:03.251 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/_vs/browserLink - null null
+2026-11-23 23:41:03.251 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-23 23:41:03.253 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-11-23 23:41:03.255 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/_framework/aspnetcore-browser-refresh.js - 200 14923 application/javascript; charset=utf-8 28.5205ms
+2026-11-23 23:41:03.257 +00:00 [INF] CORS policy execution failed.
+2026-11-23 23:41:03.258 +00:00 [INF] Request origin https://localhost:44344 does not have permission to access the resource.
+2026-11-23 23:41:03.302 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-11-23 23:41:03.304 +00:00 [INF] Sending file with download name ''.
+2026-11-23 23:41:03.304 +00:00 [INF] Sending file with download name ''.
+2026-11-23 23:41:03.306 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-11-23 23:41:03.306 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-11-23 23:41:03.306 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/scalar.js - 304 null null 80.4247ms
+2026-11-23 23:41:03.306 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/scalar.aspnetcore.js - 304 null null 55.8179ms
+2026-11-23 23:41:03.323 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/_vs/browserLink - 200 null text/javascript; charset=UTF-8 72.8155ms
+2026-11-23 23:41:03.390 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/openapi/v1.json - null null
+2026-11-23 23:41:03.391 +00:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-11-23 23:41:03.412 +00:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-11-23 23:41:03.415 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/openapi/v1.json - 200 null application/json;charset=utf-8 25.1815ms
+2026-11-23 23:42:05.353 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 23:42:05.355 +00:00 [INF] Executing endpoint 'DocAskAPI.Controllers.DocumentsController.ListIndexed (DocAskAPI)'
+2026-11-23 23:42:05.422 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller DocAskAPI.Controllers.DocumentsController (DocAskAPI).
+2026-11-23 23:42:05.562 +00:00 [INF] Indexed document list requested.
+2026-11-23 23:42:06.497 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[DocAskAPI.Interfaces.IndexedDocumentSummary, DocAskAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-23 23:42:06.516 +00:00 [INF] Executed action DocAskAPI.Controllers.DocumentsController.ListIndexed (DocAskAPI) in 1086.183ms
+2026-11-23 23:42:06.516 +00:00 [INF] Executed endpoint 'DocAskAPI.Controllers.DocumentsController.ListIndexed (DocAskAPI)'
+2026-11-23 23:42:06.517 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 1164.2796ms
+2026-11-23 23:42:06.525 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 23:42:06.529 +00:00 [INF] Executing endpoint 'DocAskAPI.Controllers.DocumentsController.ListIndexed (DocAskAPI)'
+2026-11-23 23:42:06.529 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller DocAskAPI.Controllers.DocumentsController (DocAskAPI).
+2026-11-23 23:42:06.530 +00:00 [INF] Indexed document list requested.
+2026-11-23 23:42:06.712 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[DocAskAPI.Interfaces.IndexedDocumentSummary, DocAskAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-23 23:42:06.714 +00:00 [INF] Executed action DocAskAPI.Controllers.DocumentsController.ListIndexed (DocAskAPI) in 184.1995ms
+2026-11-23 23:42:06.714 +00:00 [INF] Executed endpoint 'DocAskAPI.Controllers.DocumentsController.ListIndexed (DocAskAPI)'
+2026-11-23 23:42:06.716 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 190.7972ms
+2026-11-23 23:42:21.556 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Documents/Upload - multipart/form-data; boundary=----WebKitFormBoundaryi9rKkABU9dgUzbzN 192969
+2026-11-23 23:42:21.560 +00:00 [INF] CORS policy execution failed.
+2026-11-23 23:42:21.560 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 23:42:21.561 +00:00 [INF] Executing endpoint 'DocAskAPI.Controllers.DocumentsController.Upload (DocAskAPI)'
+2026-11-23 23:42:21.593 +00:00 [INF] Route matched with {action = "Upload", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Upload(Microsoft.AspNetCore.Http.IFormFile, System.Threading.CancellationToken) on controller DocAskAPI.Controllers.DocumentsController (DocAskAPI).
+2026-11-23 23:42:21.670 +00:00 [INF] Document upload request received for CollegeAPIDiagram.pdf.
+2026-11-23 23:42:25.182 +00:00 [INF] Document 862ebccb uploaded successfully with 1 chunks.
+2026-11-23 23:42:25.184 +00:00 [INF] Executing OkObjectResult, writing value of type 'DocAskAPI.Interfaces.DocumentInfo'.
+2026-11-23 23:42:25.213 +00:00 [INF] Executed action DocAskAPI.Controllers.DocumentsController.Upload (DocAskAPI) in 3619.4715ms
+2026-11-23 23:42:25.213 +00:00 [INF] Executed endpoint 'DocAskAPI.Controllers.DocumentsController.Upload (DocAskAPI)'
+2026-11-23 23:42:25.219 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Documents/Upload - 200 null application/json; charset=utf-8 3663.3776ms
+2026-11-23 23:42:25.233 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 23:42:25.233 +00:00 [INF] Executing endpoint 'DocAskAPI.Controllers.DocumentsController.ListIndexed (DocAskAPI)'
+2026-11-23 23:42:25.234 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller DocAskAPI.Controllers.DocumentsController (DocAskAPI).
+2026-11-23 23:42:25.235 +00:00 [INF] Indexed document list requested.
+2026-11-23 23:42:25.429 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[DocAskAPI.Interfaces.IndexedDocumentSummary, DocAskAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-23 23:42:25.432 +00:00 [INF] Executed action DocAskAPI.Controllers.DocumentsController.ListIndexed (DocAskAPI) in 197.3421ms
+2026-11-23 23:42:25.432 +00:00 [INF] Executed endpoint 'DocAskAPI.Controllers.DocumentsController.ListIndexed (DocAskAPI)'
+2026-11-23 23:42:25.434 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 201.5024ms
+2026-11-23 23:42:31.501 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 23:42:31.502 +00:00 [INF] Executing endpoint 'DocAskAPI.Controllers.DocumentsController.ListIndexed (DocAskAPI)'
+2026-11-23 23:42:31.502 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller DocAskAPI.Controllers.DocumentsController (DocAskAPI).
+2026-11-23 23:42:31.503 +00:00 [INF] Indexed document list requested.
+2026-11-23 23:42:31.685 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[DocAskAPI.Interfaces.IndexedDocumentSummary, DocAskAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-23 23:42:31.686 +00:00 [INF] Executed action DocAskAPI.Controllers.DocumentsController.ListIndexed (DocAskAPI) in 183.1572ms
+2026-11-23 23:42:31.686 +00:00 [INF] Executed endpoint 'DocAskAPI.Controllers.DocumentsController.ListIndexed (DocAskAPI)'
+2026-11-23 23:42:31.686 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 186.0656ms
+2026-11-23 23:42:42.217 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/rag - application/json 49
+2026-11-23 23:42:42.218 +00:00 [INF] CORS policy execution failed.
+2026-11-23 23:42:42.218 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 23:42:42.218 +00:00 [INF] Executing endpoint 'DocAskAPI.Controllers.DocumentsController.AskQuestionRag (DocAskAPI)'
+2026-11-23 23:42:42.237 +00:00 [INF] Route matched with {action = "AskQuestionRag", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AskQuestionRag(AskRequest) on controller DocAskAPI.Controllers.DocumentsController (DocAskAPI).
+2026-11-23 23:42:42.297 +00:00 [INF] Cross-document RAG question requested.
+2026-11-23 23:42:43.650 +00:00 [INF] Cross-document RAG question completed with 3 sources.
+2026-11-23 23:42:43.652 +00:00 [INF] Executing OkObjectResult, writing value of type 'DocAskAPI.Models.RagModel+AskResponse'.
+2026-11-23 23:42:43.656 +00:00 [INF] Executed action DocAskAPI.Controllers.DocumentsController.AskQuestionRag (DocAskAPI) in 1418.0571ms
+2026-11-23 23:42:43.656 +00:00 [INF] Executed endpoint 'DocAskAPI.Controllers.DocumentsController.AskQuestionRag (DocAskAPI)'
+2026-11-23 23:42:43.657 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/rag - 200 null application/json; charset=utf-8 1440.4763ms
+2026-11-23 23:42:53.957 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/ragStream - application/json 49
+2026-11-23 23:42:53.959 +00:00 [INF] CORS policy execution failed.
+2026-11-23 23:42:53.959 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 23:42:53.959 +00:00 [INF] Executing endpoint 'DocAskAPI.Controllers.DocumentsController.AskQuestionRagStream (DocAskAPI)'
+2026-11-23 23:42:53.980 +00:00 [INF] Route matched with {action = "AskQuestionRagStream", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AskQuestionRagStream(AskRequest, System.Threading.CancellationToken) on controller DocAskAPI.Controllers.DocumentsController (DocAskAPI).
+2026-11-23 23:42:55.583 +00:00 [INF] Executed action DocAskAPI.Controllers.DocumentsController.AskQuestionRagStream (DocAskAPI) in 1603.0463ms
+2026-11-23 23:42:55.584 +00:00 [INF] Executed endpoint 'DocAskAPI.Controllers.DocumentsController.AskQuestionRagStream (DocAskAPI)'
+2026-11-23 23:42:55.584 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/ragStream - 200 null text/event-stream 1627.2868ms
+2026-11-23 23:43:03.331 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/AgentV1/stream - application/json 77
+2026-11-23 23:43:03.332 +00:00 [INF] CORS policy execution failed.
+2026-11-23 23:43:03.332 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 23:43:03.333 +00:00 [INF] Executing endpoint 'DocAskAPI.Controllers.AgentV1Controller.Stream (DocAskAPI)'
+2026-11-23 23:43:03.348 +00:00 [INF] Route matched with {action = "Stream", controller = "AgentV1"}. Executing controller action with signature System.Threading.Tasks.Task Stream(AgentRequest, System.Threading.CancellationToken) on controller DocAskAPI.Controllers.AgentV1Controller (DocAskAPI).
+2026-11-23 23:43:03.374 +00:00 [INF] Agent stream request received with 1 messages.
+2026-11-23 23:43:05.757 +00:00 [INF] Agent stream request completed.
+2026-11-23 23:43:05.760 +00:00 [INF] Executed action DocAskAPI.Controllers.AgentV1Controller.Stream (DocAskAPI) in 2411.5634ms
+2026-11-23 23:43:05.760 +00:00 [INF] Executed endpoint 'DocAskAPI.Controllers.AgentV1Controller.Stream (DocAskAPI)'
+2026-11-23 23:43:05.761 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/AgentV1/stream - 200 null text/event-stream 2430.1323ms
+2026-11-23 23:43:12.342 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-23 23:43:12.342 +00:00 [INF] Executing endpoint 'DocAskAPI.Controllers.DocumentsController.ListIndexed (DocAskAPI)'
+2026-11-23 23:43:12.342 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller DocAskAPI.Controllers.DocumentsController (DocAskAPI).
+2026-11-23 23:43:12.342 +00:00 [INF] Indexed document list requested.
+2026-11-23 23:43:12.553 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[DocAskAPI.Interfaces.IndexedDocumentSummary, DocAskAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-23 23:43:12.553 +00:00 [INF] Executed action DocAskAPI.Controllers.DocumentsController.ListIndexed (DocAskAPI) in 211.0929ms
+2026-11-23 23:43:12.554 +00:00 [INF] Executed endpoint 'DocAskAPI.Controllers.DocumentsController.ListIndexed (DocAskAPI)'
+2026-11-23 23:43:12.554 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 212.689ms
+2026-11-23 23:43:23.751 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Documents/721e9ef4/askDocument/stream - application/json 55
+2026-11-23 23:43:23.753 +00:00 [INF] CORS policy execution failed.
+2026-11-23 23:43:23.753 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 23:43:23.753 +00:00 [INF] Executing endpoint 'DocAskAPI.Controllers.DocumentsController.AskDocumenStream (DocAskAPI)'
+2026-11-23 23:43:23.770 +00:00 [INF] Route matched with {action = "AskDocumenStream", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task AskDocumenStream(System.String, AskDocumentRequest, System.Threading.CancellationToken) on controller DocAskAPI.Controllers.DocumentsController (DocAskAPI).
+2026-11-23 23:43:23.780 +00:00 [INF] Document answer stream requested for 721e9ef4.
+2026-11-23 23:43:24.088 +00:00 [INF] Document search returned 5 sources for 721e9ef4.
+2026-11-23 23:43:24.103 +00:00 [INF] Document answer stream completed for 721e9ef4.
+2026-11-23 23:43:24.481 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:43:24.482 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:43:24.483 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:43:24.483 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:43:24.483 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:43:24.484 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:43:24.484 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:43:24.484 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:43:24.485 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:43:24.485 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:43:24.485 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:43:24.486 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:43:24.486 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:43:24.486 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:43:24.486 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:43:24.487 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:43:24.487 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:43:24.488 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:43:24.488 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:43:24.489 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:43:24.489 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:43:24.489 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:43:24.490 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:43:24.490 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:43:24.490 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:43:24.490 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:43:24.490 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:43:24.490 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:43:24.490 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:43:24.490 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:43:24.490 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:43:24.491 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:43:24.491 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:43:24.491 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:43:24.491 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:43:24.491 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:43:24.491 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-23 23:43:24.491 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-23 23:43:24.519 +00:00 [INF] Executed action DocAskAPI.Controllers.DocumentsController.AskDocumenStream (DocAskAPI) in 748.2885ms
+2026-11-23 23:43:24.519 +00:00 [INF] Executed endpoint 'DocAskAPI.Controllers.DocumentsController.AskDocumenStream (DocAskAPI)'
+2026-11-23 23:43:24.520 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Documents/721e9ef4/askDocument/stream - 200 null text/event-stream 768.7368ms
+2026-11-23 23:43:33.296 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Conversation/stream - application/json 121
+2026-11-23 23:43:33.296 +00:00 [INF] CORS policy execution failed.
+2026-11-23 23:43:33.297 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-23 23:43:33.297 +00:00 [INF] Executing endpoint 'DocAskAPI.Controllers.ConversationController.Stream (DocAskAPI)'
+2026-11-23 23:43:33.314 +00:00 [INF] Route matched with {action = "Stream", controller = "Conversation"}. Executing controller action with signature System.Threading.Tasks.Task Stream(ConversationRequest, System.Threading.CancellationToken) on controller DocAskAPI.Controllers.ConversationController (DocAskAPI).
+2026-11-23 23:43:39.493 +00:00 [INF] Executed action DocAskAPI.Controllers.ConversationController.Stream (DocAskAPI) in 6178.3256ms
+2026-11-23 23:43:39.493 +00:00 [INF] Executed endpoint 'DocAskAPI.Controllers.ConversationController.Stream (DocAskAPI)'
+2026-11-23 23:43:39.494 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Conversation/stream - 200 null text/event-stream 6198.3329ms

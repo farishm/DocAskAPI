@@ -1,0 +1,110 @@
+2026-11-26 00:02:42.197 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar - null null
+2026-11-26 00:02:42.364 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-26 00:02:42.374 +00:00 [INF] Executing RedirectResult, redirecting to scalar/.
+2026-11-26 00:02:42.376 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-26 00:02:42.401 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/ - null null
+2026-11-26 00:02:42.409 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-26 00:02:42.415 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar - 302 null null 232.3301ms
+2026-11-26 00:02:42.530 +00:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-11-26 00:02:42.551 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-26 00:02:42.554 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/ - 200 null text/html 152.7994ms
+2026-11-26 00:02:42.580 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/scalar.aspnetcore.js - null null
+2026-11-26 00:02:42.580 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-26 00:02:42.580 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/scalar.js - null null
+2026-11-26 00:02:42.580 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/_vs/browserLink - null null
+2026-11-26 00:02:42.582 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-11-26 00:02:42.584 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/_framework/aspnetcore-browser-refresh.js - 200 14923 application/javascript; charset=utf-8 3.714ms
+2026-11-26 00:02:42.587 +00:00 [INF] CORS policy execution failed.
+2026-11-26 00:02:42.588 +00:00 [INF] Request origin https://localhost:44344 does not have permission to access the resource.
+2026-11-26 00:02:42.588 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-11-26 00:02:42.593 +00:00 [INF] Sending file with download name ''.
+2026-11-26 00:02:42.596 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-11-26 00:02:42.596 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/scalar.aspnetcore.js - 304 null null 16.9302ms
+2026-11-26 00:02:42.600 +00:00 [INF] Sending file with download name ''.
+2026-11-26 00:02:42.601 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-11-26 00:02:42.601 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/scalar.js - 304 null null 21.5284ms
+2026-11-26 00:02:42.617 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/_vs/browserLink - 200 null text/javascript; charset=UTF-8 37.4111ms
+2026-11-26 00:02:42.740 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/openapi/v1.json - null null
+2026-11-26 00:02:42.744 +00:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-11-26 00:02:42.763 +00:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-11-26 00:02:42.767 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/openapi/v1.json - 200 null application/json;charset=utf-8 26.4575ms
+2026-11-26 00:20:43.327 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar - null null
+2026-11-26 00:20:43.533 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-26 00:20:43.544 +00:00 [INF] Executing RedirectResult, redirecting to scalar/.
+2026-11-26 00:20:43.546 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-26 00:20:43.568 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/ - null null
+2026-11-26 00:20:43.575 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-26 00:20:43.591 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar - 302 null null 284.0911ms
+2026-11-26 00:20:43.730 +00:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-11-26 00:20:43.756 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-26 00:20:43.758 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/ - 200 null text/html 189.8046ms
+2026-11-26 00:20:43.767 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/scalar.js - null null
+2026-11-26 00:20:43.767 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/scalar.aspnetcore.js - null null
+2026-11-26 00:20:43.768 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-26 00:20:43.770 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-11-26 00:20:43.772 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/_vs/browserLink - null null
+2026-11-26 00:20:43.774 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/_framework/aspnetcore-browser-refresh.js - 200 14923 application/javascript; charset=utf-8 5.3313ms
+2026-11-26 00:20:43.777 +00:00 [INF] CORS policy execution failed.
+2026-11-26 00:20:43.777 +00:00 [INF] Request origin https://localhost:44344 does not have permission to access the resource.
+2026-11-26 00:20:43.778 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-11-26 00:20:43.784 +00:00 [INF] Sending file with download name ''.
+2026-11-26 00:20:43.787 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-11-26 00:20:43.788 +00:00 [INF] Sending file with download name ''.
+2026-11-26 00:20:43.788 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-11-26 00:20:43.789 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/scalar.aspnetcore.js - 304 null null 22.0602ms
+2026-11-26 00:20:43.789 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/scalar.js - 304 null null 22.0624ms
+2026-11-26 00:20:43.826 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/_vs/browserLink - 200 null text/javascript; charset=UTF-8 54.2114ms
+2026-11-26 00:20:43.907 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/openapi/v1.json - null null
+2026-11-26 00:20:43.908 +00:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-11-26 00:20:43.931 +00:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-11-26 00:20:43.936 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/openapi/v1.json - 200 null application/json;charset=utf-8 29.2849ms
+2026-11-26 00:21:51.215 +00:00 [INF] Request starting HTTP/2 POST https://localhost:44344/api/Chat - application/json 55
+2026-11-26 00:21:51.217 +00:00 [INF] CORS policy execution failed.
+2026-11-26 00:21:51.217 +00:00 [INF] Request origin https://localhost:44344 does not have permission to access the resource.
+2026-11-26 00:21:51.218 +00:00 [INF] Executing endpoint 'DocAskAPI.Controllers.ChatController.Post (DocAskAPI)'
+2026-11-26 00:21:51.304 +00:00 [INF] Route matched with {action = "Post", controller = "Chat"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[DocAskAPI.Models.ChatModel+ChatResponse]] Post(ChatRequest) on controller DocAskAPI.Controllers.ChatController (DocAskAPI).
+2026-11-26 00:21:53.109 +00:00 [INF] Executing OkObjectResult, writing value of type 'DocAskAPI.Models.ChatModel+ChatResponse'.
+2026-11-26 00:21:53.134 +00:00 [INF] Executed action DocAskAPI.Controllers.ChatController.Post (DocAskAPI) in 1816.7162ms
+2026-11-26 00:21:53.134 +00:00 [INF] Executed endpoint 'DocAskAPI.Controllers.ChatController.Post (DocAskAPI)'
+2026-11-26 00:21:53.137 +00:00 [INF] Request finished HTTP/2 POST https://localhost:44344/api/Chat - 200 null application/json; charset=utf-8 1922.3636ms
+2026-11-26 02:15:28.267 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar - null null
+2026-11-26 02:15:28.576 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-26 02:15:28.587 +00:00 [INF] Executing RedirectResult, redirecting to scalar/.
+2026-11-26 02:15:28.589 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-26 02:15:28.613 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/ - null null
+2026-11-26 02:15:28.618 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-26 02:15:28.628 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar - 302 null null 385.0113ms
+2026-11-26 02:15:28.835 +00:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-11-26 02:15:28.882 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-26 02:15:28.884 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/ - 200 null text/html 271.6504ms
+2026-11-26 02:15:28.890 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/scalar.js - null null
+2026-11-26 02:15:28.890 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-26 02:15:28.892 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/scalar.aspnetcore.js - null null
+2026-11-26 02:15:28.895 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-11-26 02:15:28.900 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/_framework/aspnetcore-browser-refresh.js - 200 14923 application/javascript; charset=utf-8 8.7659ms
+2026-11-26 02:15:28.903 +00:00 [INF] CORS policy execution failed.
+2026-11-26 02:15:28.904 +00:00 [INF] Request origin https://localhost:44344 does not have permission to access the resource.
+2026-11-26 02:15:28.904 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/_vs/browserLink - null null
+2026-11-26 02:15:28.905 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-11-26 02:15:28.912 +00:00 [INF] Sending file with download name ''.
+2026-11-26 02:15:28.916 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-11-26 02:15:28.918 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/scalar.aspnetcore.js - 304 null null 25.9923ms
+2026-11-26 02:15:28.939 +00:00 [INF] Sending file with download name ''.
+2026-11-26 02:15:28.940 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-11-26 02:15:28.940 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/scalar.js - 304 null null 50.4154ms
+2026-11-26 02:15:29.026 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/_vs/browserLink - 200 null text/javascript; charset=UTF-8 121.3849ms
+2026-11-26 02:15:29.244 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/openapi/v1.json - null null
+2026-11-26 02:15:29.245 +00:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-11-26 02:15:29.307 +00:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-11-26 02:15:29.311 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/openapi/v1.json - 200 null application/json;charset=utf-8 67.0241ms
+2026-11-26 02:17:18.073 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/rag - application/json 49
+2026-11-26 02:17:18.120 +00:00 [INF] CORS policy execution failed.
+2026-11-26 02:17:18.120 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-26 02:17:18.121 +00:00 [INF] Executing endpoint 'DocAskAPI.Controllers.DocumentsController.AskQuestionRag (DocAskAPI)'
+2026-11-26 02:17:18.193 +00:00 [INF] Route matched with {action = "AskQuestionRag", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AskQuestionRag(AskRequest) on controller DocAskAPI.Controllers.DocumentsController (DocAskAPI).
+2026-11-26 02:17:18.379 +00:00 [INF] Cross-document RAG question requested.
+2026-11-26 02:17:21.306 +00:00 [INF] Cross-document RAG question completed with 3 sources.
+2026-11-26 02:17:21.323 +00:00 [INF] Executing OkObjectResult, writing value of type 'DocAskAPI.Models.RagModel+AskResponse'.
+2026-11-26 02:17:21.339 +00:00 [INF] Executed action DocAskAPI.Controllers.DocumentsController.AskQuestionRag (DocAskAPI) in 3138.5147ms
+2026-11-26 02:17:21.339 +00:00 [INF] Executed endpoint 'DocAskAPI.Controllers.DocumentsController.AskQuestionRag (DocAskAPI)'
+2026-11-26 02:17:21.342 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Documents/AskQuestion/rag - 200 null application/json; charset=utf-8 3269.7181ms

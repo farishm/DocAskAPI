@@ -1,0 +1,367 @@
+2026-11-22 23:36:42.432 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar - null null
+2026-11-22 23:36:42.838 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-22 23:36:42.872 +00:00 [INF] Executing RedirectResult, redirecting to scalar/.
+2026-11-22 23:36:42.879 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-22 23:36:42.947 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/ - null null
+2026-11-22 23:36:42.969 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-22 23:36:42.992 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar - 302 null null 594.2526ms
+2026-11-22 23:36:43.411 +00:00 [INF] Write content with HTTP Response ContentType of text/html
+2026-11-22 23:36:43.472 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-11-22 23:36:43.497 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/scalar.js - null null
+2026-11-22 23:36:43.497 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/_vs/browserLink - null null
+2026-11-22 23:36:43.497 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/_framework/aspnetcore-browser-refresh.js - null null
+2026-11-22 23:36:43.497 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/scalar/scalar.aspnetcore.js - null null
+2026-11-22 23:36:43.497 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/ - 200 null text/html 531.8388ms
+2026-11-22 23:36:43.501 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-11-22 23:36:43.508 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/_framework/aspnetcore-browser-refresh.js - 200 14931 application/javascript; charset=utf-8 8.97ms
+2026-11-22 23:36:43.509 +00:00 [INF] CORS policy execution failed.
+2026-11-22 23:36:43.510 +00:00 [INF] Request origin https://localhost:44344 does not have permission to access the resource.
+2026-11-22 23:36:43.513 +00:00 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-11-22 23:36:43.521 +00:00 [INF] Sending file with download name ''.
+2026-11-22 23:36:43.525 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-11-22 23:36:43.529 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/scalar.aspnetcore.js - 304 null null 31.4318ms
+2026-11-22 23:36:43.529 +00:00 [INF] Sending file with download name ''.
+2026-11-22 23:36:43.530 +00:00 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-11-22 23:36:43.530 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/scalar/scalar.js - 304 null null 33.2227ms
+2026-11-22 23:36:43.568 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/_vs/browserLink - 200 null text/javascript; charset=UTF-8 70.6388ms
+2026-11-22 23:36:43.653 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44344/openapi/v1.json - null null
+2026-11-22 23:36:43.654 +00:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-11-22 23:36:43.722 +00:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-11-22 23:36:43.727 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44344/openapi/v1.json - 200 null application/json;charset=utf-8 74.1485ms
+2026-11-22 23:37:43.215 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-22 23:37:43.223 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-22 23:37:43.342 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-22 23:37:43.515 +00:00 [INF] Indexed document list requested.
+2026-11-22 23:37:44.647 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[AItrialAPI001.Interfaces.IndexedDocumentSummary, AItrialAPI001, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-22 23:37:44.683 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001) in 1328.3527ms
+2026-11-22 23:37:44.684 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-22 23:37:44.691 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 1476.0793ms
+2026-11-22 23:39:58.743 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/AgentV1/stream - application/json 112
+2026-11-22 23:39:58.749 +00:00 [INF] CORS policy execution failed.
+2026-11-22 23:39:58.750 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-22 23:39:58.786 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.AgentV1Controller.Stream (AItrialAPI001)'
+2026-11-22 23:39:58.821 +00:00 [INF] Route matched with {action = "Stream", controller = "AgentV1"}. Executing controller action with signature System.Threading.Tasks.Task Stream(AgentRequest, System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.AgentV1Controller (AItrialAPI001).
+2026-11-22 23:39:58.935 +00:00 [INF] Agent stream request received with 1 messages.
+2026-11-22 23:40:18.953 +00:00 [INF] Agent stream request completed.
+2026-11-22 23:40:18.954 +00:00 [INF] Executed action AItrialAPI001.Controllers.AgentV1Controller.Stream (AItrialAPI001) in 20133.1961ms
+2026-11-22 23:40:18.954 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.AgentV1Controller.Stream (AItrialAPI001)'
+2026-11-22 23:40:18.955 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/AgentV1/stream - 200 null text/event-stream 20212.842ms
+2026-11-22 23:42:14.019 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/AgentV1/stream - application/json 306
+2026-11-22 23:42:14.023 +00:00 [INF] CORS policy execution failed.
+2026-11-22 23:42:14.023 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-22 23:42:14.023 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.AgentV1Controller.Stream (AItrialAPI001)'
+2026-11-22 23:42:14.024 +00:00 [INF] Route matched with {action = "Stream", controller = "AgentV1"}. Executing controller action with signature System.Threading.Tasks.Task Stream(AgentRequest, System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.AgentV1Controller (AItrialAPI001).
+2026-11-22 23:42:14.026 +00:00 [INF] Agent stream request received with 3 messages.
+2026-11-22 23:42:20.190 +00:00 [INF] Agent stream request completed.
+2026-11-22 23:42:20.191 +00:00 [INF] Executed action AItrialAPI001.Controllers.AgentV1Controller.Stream (AItrialAPI001) in 6166.6973ms
+2026-11-22 23:42:20.191 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.AgentV1Controller.Stream (AItrialAPI001)'
+2026-11-22 23:42:20.192 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/AgentV1/stream - 200 null text/event-stream 6173.9935ms
+2026-11-22 23:42:53.923 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-22 23:42:53.926 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-22 23:42:53.927 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-22 23:42:53.928 +00:00 [INF] Indexed document list requested.
+2026-11-22 23:42:54.165 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[AItrialAPI001.Interfaces.IndexedDocumentSummary, AItrialAPI001, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-22 23:42:54.168 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001) in 241.1307ms
+2026-11-22 23:42:54.169 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-22 23:42:54.170 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 247.2258ms
+2026-11-22 23:43:27.929 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Documents/721e9ef4/askDocument/stream - application/json 49
+2026-11-22 23:43:27.932 +00:00 [INF] CORS policy execution failed.
+2026-11-22 23:43:27.935 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-22 23:43:27.935 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.AskDocumenStream (AItrialAPI001)'
+2026-11-22 23:43:27.955 +00:00 [INF] Route matched with {action = "AskDocumenStream", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task AskDocumenStream(System.String, AskDocumentRequest, System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-22 23:43:27.971 +00:00 [INF] Document answer stream requested for 721e9ef4.
+2026-11-22 23:43:28.600 +00:00 [INF] Document search returned 5 sources for 721e9ef4.
+2026-11-22 23:43:28.658 +00:00 [INF] Document answer stream completed for 721e9ef4.
+2026-11-22 23:43:29.050 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:43:29.053 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:43:29.054 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:43:29.055 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:43:29.055 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:43:29.056 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:43:29.057 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:43:29.058 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:43:29.058 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:43:29.059 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:43:29.059 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:43:29.060 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:43:29.060 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:43:29.062 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:43:29.062 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:43:29.063 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:43:29.091 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.AskDocumenStream (AItrialAPI001) in 1135.5267ms
+2026-11-22 23:43:29.091 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.AskDocumenStream (AItrialAPI001)'
+2026-11-22 23:43:29.092 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Documents/721e9ef4/askDocument/stream - 200 null text/event-stream 1163.4322ms
+2026-11-22 23:48:39.074 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-22 23:48:39.075 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-22 23:48:39.076 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-22 23:48:39.077 +00:00 [INF] Indexed document list requested.
+2026-11-22 23:48:39.893 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[AItrialAPI001.Interfaces.IndexedDocumentSummary, AItrialAPI001, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-22 23:48:39.894 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001) in 817.7398ms
+2026-11-22 23:48:39.894 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-22 23:48:39.895 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 821.7727ms
+2026-11-22 23:49:14.060 +00:00 [INF] Request starting HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - null null
+2026-11-22 23:49:14.061 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-22 23:49:14.061 +00:00 [INF] Route matched with {action = "ListIndexed", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListIndexed(System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-22 23:49:14.061 +00:00 [INF] Indexed document list requested.
+2026-11-22 23:49:14.310 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[AItrialAPI001.Interfaces.IndexedDocumentSummary, AItrialAPI001, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-11-22 23:49:14.312 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001) in 250.2741ms
+2026-11-22 23:49:14.312 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.ListIndexed (AItrialAPI001)'
+2026-11-22 23:49:14.313 +00:00 [INF] Request finished HTTP/1.1 GET https://localhost:44344/api/Documents/ListDocuments - 200 null application/json; charset=utf-8 252.7295ms
+2026-11-22 23:49:24.946 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Documents/721e9ef4/askDocument/stream - application/json 55
+2026-11-22 23:49:24.950 +00:00 [INF] CORS policy execution failed.
+2026-11-22 23:49:24.950 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-22 23:49:24.950 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.AskDocumenStream (AItrialAPI001)'
+2026-11-22 23:49:24.951 +00:00 [INF] Route matched with {action = "AskDocumenStream", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task AskDocumenStream(System.String, AskDocumentRequest, System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-22 23:49:24.954 +00:00 [INF] Document answer stream requested for 721e9ef4.
+2026-11-22 23:49:25.973 +00:00 [INF] Document search returned 5 sources for 721e9ef4.
+2026-11-22 23:49:25.974 +00:00 [INF] Document answer stream completed for 721e9ef4.
+2026-11-22 23:49:26.478 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.480 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.480 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.481 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.481 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.482 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.482 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.484 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.484 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.485 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.486 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.487 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.487 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.488 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.488 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.489 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.489 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.490 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.491 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.492 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.492 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.492 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.493 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.494 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.495 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.496 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.496 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.497 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.497 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.498 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.499 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.500 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.501 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.501 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.502 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.502 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.503 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.504 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.505 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.505 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.506 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:26.507 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:26.508 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.AskDocumenStream (AItrialAPI001) in 1556.7902ms
+2026-11-22 23:49:26.509 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.AskDocumenStream (AItrialAPI001)'
+2026-11-22 23:49:26.509 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Documents/721e9ef4/askDocument/stream - 200 null text/event-stream 1563.3823ms
+2026-11-22 23:49:46.736 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Documents/721e9ef4/askDocument/stream - application/json 76
+2026-11-22 23:49:46.736 +00:00 [INF] CORS policy execution failed.
+2026-11-22 23:49:46.737 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-22 23:49:46.737 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.DocumentsController.AskDocumenStream (AItrialAPI001)'
+2026-11-22 23:49:46.738 +00:00 [INF] Route matched with {action = "AskDocumenStream", controller = "Documents"}. Executing controller action with signature System.Threading.Tasks.Task AskDocumenStream(System.String, AskDocumentRequest, System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.DocumentsController (AItrialAPI001).
+2026-11-22 23:49:46.739 +00:00 [INF] Document answer stream requested for 721e9ef4.
+2026-11-22 23:49:47.173 +00:00 [INF] Document search returned 5 sources for 721e9ef4.
+2026-11-22 23:49:47.174 +00:00 [INF] Document answer stream completed for 721e9ef4.
+2026-11-22 23:49:47.471 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.472 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.880 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.880 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.881 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.882 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.882 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.882 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.883 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.883 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.883 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.884 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.885 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.885 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.886 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.886 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.887 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.888 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.888 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.889 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.889 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.890 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.890 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.891 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.891 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.891 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.892 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.892 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.892 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.893 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.893 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.893 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.893 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.894 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.894 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.895 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.895 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.895 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.896 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.896 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.896 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.897 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.897 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.898 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.898 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.898 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.899 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.899 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.900 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.900 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.901 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.902 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.902 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.903 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.904 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.904 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.905 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.905 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.905 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.906 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.906 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.906 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.907 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.907 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.907 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.908 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.908 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.908 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.908 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.909 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:47.909 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:47.909 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.189 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.189 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.190 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.191 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.191 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.191 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.192 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.192 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.193 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.193 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.193 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.194 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.194 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.194 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.195 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.196 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.196 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.197 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.197 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.198 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.198 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.199 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.199 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.199 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.199 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.200 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.200 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.202 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.202 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.203 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.204 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.205 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.205 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.206 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.206 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.207 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.207 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.208 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.209 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.209 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.209 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.210 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.210 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.211 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.211 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.212 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.212 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.213 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.213 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.213 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.214 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.214 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.215 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.215 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.215 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.216 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.216 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.217 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.218 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.218 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.219 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.219 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.219 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.220 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.221 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.221 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.222 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.223 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.223 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.223 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.224 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.224 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.224 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.225 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.225 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.225 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.226 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.226 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.227 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.227 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.228 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.228 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.228 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.229 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.229 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.229 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.230 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.230 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.230 +00:00 [INF] Cross-document RAG stream requested.
+2026-11-22 23:49:48.230 +00:00 [INF] Cross-document RAG stream completed.
+2026-11-22 23:49:48.231 +00:00 [INF] Executed action AItrialAPI001.Controllers.DocumentsController.AskDocumenStream (AItrialAPI001) in 1493.1798ms
+2026-11-22 23:49:48.231 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.DocumentsController.AskDocumenStream (AItrialAPI001)'
+2026-11-22 23:49:48.232 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Documents/721e9ef4/askDocument/stream - 200 null text/event-stream 1496.5117ms
+2026-11-22 23:55:46.147 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Conversation/stream - application/json 121
+2026-11-22 23:55:46.148 +00:00 [INF] CORS policy execution failed.
+2026-11-22 23:55:46.148 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-22 23:55:46.150 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.ConversationController.Stream (AItrialAPI001)'
+2026-11-22 23:55:46.190 +00:00 [INF] Route matched with {action = "Stream", controller = "Conversation"}. Executing controller action with signature System.Threading.Tasks.Task Stream(ConversationRequest, System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.ConversationController (AItrialAPI001).
+2026-11-22 23:55:52.206 +00:00 [INF] Executed action AItrialAPI001.Controllers.ConversationController.Stream (AItrialAPI001) in 6015.717ms
+2026-11-22 23:55:52.206 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.ConversationController.Stream (AItrialAPI001)'
+2026-11-22 23:55:52.206 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Conversation/stream - 200 null text/event-stream 6059.9357ms
+2026-11-22 23:56:36.456 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Conversation/stream - application/json 68
+2026-11-22 23:56:36.460 +00:00 [INF] CORS policy execution failed.
+2026-11-22 23:56:36.460 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-22 23:56:36.461 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.ConversationController.Stream (AItrialAPI001)'
+2026-11-22 23:56:36.461 +00:00 [INF] Route matched with {action = "Stream", controller = "Conversation"}. Executing controller action with signature System.Threading.Tasks.Task Stream(ConversationRequest, System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.ConversationController (AItrialAPI001).
+2026-11-22 23:56:38.554 +00:00 [INF] Executed action AItrialAPI001.Controllers.ConversationController.Stream (AItrialAPI001) in 2093.1622ms
+2026-11-22 23:56:38.555 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.ConversationController.Stream (AItrialAPI001)'
+2026-11-22 23:56:38.556 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Conversation/stream - 200 null text/event-stream 2100.5996ms
+2026-11-22 23:58:28.845 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Conversation/stream - application/json 95
+2026-11-22 23:58:28.846 +00:00 [INF] CORS policy execution failed.
+2026-11-22 23:58:28.846 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-22 23:58:28.847 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.ConversationController.Stream (AItrialAPI001)'
+2026-11-22 23:58:28.847 +00:00 [INF] Route matched with {action = "Stream", controller = "Conversation"}. Executing controller action with signature System.Threading.Tasks.Task Stream(ConversationRequest, System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.ConversationController (AItrialAPI001).
+2026-11-22 23:58:30.076 +00:00 [INF] Executed action AItrialAPI001.Controllers.ConversationController.Stream (AItrialAPI001) in 1228.553ms
+2026-11-22 23:58:30.076 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.ConversationController.Stream (AItrialAPI001)'
+2026-11-22 23:58:30.077 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Conversation/stream - 200 null text/event-stream 1231.8925ms
+2026-11-22 23:58:48.028 +00:00 [INF] Request starting HTTP/1.1 POST https://localhost:44344/api/Conversation/stream - application/json 96
+2026-11-22 23:58:48.029 +00:00 [INF] CORS policy execution failed.
+2026-11-22 23:58:48.030 +00:00 [INF] Request origin http://localhost:5173 does not have permission to access the resource.
+2026-11-22 23:58:48.030 +00:00 [INF] Executing endpoint 'AItrialAPI001.Controllers.ConversationController.Stream (AItrialAPI001)'
+2026-11-22 23:58:48.031 +00:00 [INF] Route matched with {action = "Stream", controller = "Conversation"}. Executing controller action with signature System.Threading.Tasks.Task Stream(ConversationRequest, System.Threading.CancellationToken) on controller AItrialAPI001.Controllers.ConversationController (AItrialAPI001).
+2026-11-22 23:58:50.705 +00:00 [INF] Executed action AItrialAPI001.Controllers.ConversationController.Stream (AItrialAPI001) in 2673.7737ms
+2026-11-22 23:58:50.706 +00:00 [INF] Executed endpoint 'AItrialAPI001.Controllers.ConversationController.Stream (AItrialAPI001)'
+2026-11-22 23:58:50.706 +00:00 [INF] Request finished HTTP/1.1 POST https://localhost:44344/api/Conversation/stream - 200 null text/event-stream 2679.0083ms
