@@ -24,17 +24,25 @@ builder.Host.UseSerilog((context, _, configuration) => configuration
         shared: true,
         flushToDiskInterval: TimeSpan.FromSeconds(1)));
 
-// CORS — allowed origins come from configuration
-// Local: falls back to the Vite dev server. Azure: set Cors__Origins__0 in App Service.
-var corsOrigins = builder.Configuration.GetSection("Cors:Origins").Get<string[]>()
-                  ?? ["http://localhost:5174"];
+// CORS — allowed origins come from configuration.
+// Azure/App Service can set Cors__Origins__0, Cors__Origins__1, etc.
+var corsOrigins = builder.Configuration
+    .GetSection("Cors:Origins")
+    .Get<string[]>()
+    ?? [
+        "http://localhost:4200",
+        "http://localhost:5174"
+    ];
 
 builder.Services.AddCors(options =>
 {
-    options.AddPolicy("ReactApp", policy =>
-        policy.WithOrigins(corsOrigins)
-              .AllowAnyHeader()
-              .AllowAnyMethod());
+    options.AddPolicy("Frontend", policy =>
+    {
+        policy
+            .WithOrigins(corsOrigins)
+            .AllowAnyHeader()
+            .AllowAnyMethod();
+    });
 });
 
 // Add services to the container.
@@ -99,9 +107,9 @@ app.UseExceptionHandler();
     app.MapScalarApiReference();
 //}
 
-app.UseCors("ReactApp");   // must come before UseAuthorization and MapControllers
-
 app.UseHttpsRedirection();
+
+app.UseCors("Frontend");   // must come before UseAuthorization and MapControllers
 
 app.UseAuthorization();
 
